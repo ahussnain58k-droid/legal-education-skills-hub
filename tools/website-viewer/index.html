@@ -1,0 +1,70 @@
+{% extends "_base.html" %}
+
+{% block content %}
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Agent Skills for<br>Legal Education.</h1>
+            <p class="hero-text">
+                Install a meta skill for your role. It stays active in the background &mdash;
+                routing your tasks to specialized skills and recommending new ones from a live inventory.
+                You describe what you need; the skills handle the rest.
+            </p>
+            <div class="hero-actions">
+                <a href="install.html" class="btn btn-primary">Get Started &rarr;</a>
+                <a href="#personas" class="btn btn-secondary">Browse by Role &darr;</a>
+                <a href="{{ repo_url }}/blob/main/CONTRIBUTING.md" class="btn btn-secondary" target="_blank">Contribute &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Training Videos Section -->
+    <section id="training" class="training-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>TRAINING_MODULES</h2>
+                <span class="section-line"></span>
+            </div>
+            <div class="video-grid">
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/cbcmbubK5Qc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    </div>
+                    <div class="video-info">
+                        <h3>How to Install A Skill</h3>
+                        <p>A step-by-step guide to adding new capabilities to your agent.</p>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/deKrsnaz7JE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    </div>
+                    <div class="video-info">
+                        <h3>What Is A Skill?</h3>
+                        <p>Understanding the modular architecture of agent capabilities.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Personas Section -->
+    <section id="personas" class="personas-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>SKILLS_BY_ROLE</h2>
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="all">ALL</button>
+                </div>
+            </div>
+
+            <div id="personas-container">
+                <p class="loading-msg">Loading skills inventory&hellip;</p>
+            </div>
+        </div>
+    </section>
+{% endblock %}
+
+{% block scripts %}
+    <script src="js/app.js"></script>
+{% endblock %}

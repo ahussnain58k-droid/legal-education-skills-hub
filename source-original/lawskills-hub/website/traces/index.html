@@ -1,0 +1,34 @@
+{% extends "_base.html" %}
+
+{% block title %}Traces — LIL Agent Skills Hub{% endblock %}
+{% block description %}Quality traces for AI agent skills — track evaluation scores over time.{% endblock %}
+
+{% block extra_css %}
+    <link rel="stylesheet" href="{{ root }}css/traces.css">
+{% endblock %}
+
+{% block content %}
+    <!-- Traces Section -->
+    <section class="traces-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>QUALITY_TRACES</h2>
+            </div>
+            <p class="traces-subtitle">
+                Automated evaluation scores across versions — click any bar to inspect the full conversation and rubric results.
+            </p>
+            <div id="traces-app">
+                <p class="traces-empty">Loading index.json…</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detail overlay -->
+    <div class="detail-overlay" id="traces-overlay">
+        <div class="detail-panel" id="traces-detail"></div>
+    </div>
+{% endblock %}
+
+{% block scripts %}
+    <script src="{{ root }}js/traces.js"></script>
+{% endblock %}
